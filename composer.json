@@ -1,0 +1,48 @@
+{
+  "name": "b-ambitions/mx-acts",
+  "description": "Laravel package for generating Russian storage acts MX-1 and MX-3",
+  "keywords": ["laravel", "mx-1", "mx-3", "acts", "storage", "pdf", "excel"],
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Mikhail Solovian",
+      "email": "mikhail.s1990@gmail.com"
+    }
+  ],
+  "require": {
+    "php": "^8.1",
+    "illuminate/support": "^10.0|^11.0",
+    "barryvdh/laravel-dompdf": "^2.0",
+    "maatwebsite/excel": "^3.1"
+  },
+  "require-dev": {
+    "orchestra/testbench": "^8.0|^9.0",
+    "phpunit/phpunit": "^10.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "BAmbitions\\MxActs\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "BAmbitions\\MxActs\\Tests\\": "tests/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "BAmbitions\\MxActs\\MxActsServiceProvider"
+      ],
+      "aliases": {
+        "MxActs": "BAmbitions\\MxActs\\Facades\\MxActs"
+      }
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true,
+  "scripts": {
+    "test": "vendor/bin/phpunit"
+  }
+}
